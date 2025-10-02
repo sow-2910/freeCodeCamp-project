@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+  font-size: 16px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.container {
+  background-color: white;
+  max-width: 500px;
+  margin: auto;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 5px 5px 20px black;
+}
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 5px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+input:first-of-type {
+  border-radius: 15px;
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+  border-color: red;
+}
+
+input:valid,
+select:valid,
+textarea:valid {
+  border-color: green;
+}
+
+input:focus,
+textarea:focus{
+  border-color: green;
+}
+
+fieldset.radio-group {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+}
+.radio-group label {
+  display: inline;
+  font-weight: normal;
+  margin-right:50px;
+}
+
+input[type="radio"]:checked + label {
+  color: green;
+  font-weight: bold;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+button {
+  display: block;
+  margin-top: 20px;
+  width: 100%;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  padding: 12px;
+}
+
+button:hover {
+  background-color: black;
+}

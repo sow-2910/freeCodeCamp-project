@@ -1,0 +1,95 @@
+ body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    padding: 20px;
+    background-color: red;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+ }
+
+#main{
+    background-color: yellow;;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 30px;
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#title{
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 2.5em;
+    line-height: 1.2;
+}
+
+#img-div{
+    background-color: #ecf0f1;
+    padding: 15px;
+    margin: 20px auto;
+    border-radius:  8px;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+#image{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+#img-caption{
+    margin-top: 15px;
+    font-style: italic;
+    color: #555;
+    font-size: 1.05em;
+    line-height: 1.5;
+}
+
+#tribute-info{
+    text-align:left;
+    margin: 40px auto;
+    max-width: 700px;
+    line-height: 2;
+    color:#444;
+}
+
+#tribute-info h2{
+    color: #34495e;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+    text-align: center;
+}
+
+#tribute-link{
+    display: inline-block;
+    margin-top:30px;
+    padding: 12px 25px;
+    background-color: #3498db;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    
+}
+
+#tribute-link:hover{
+    transform: scale(1.1);
+    background-color: #2980b9;
+    transition: transform 0.6s, background-color 0.3s ease;
+}
+
+.time{
+    display: inline;
+    font-weight:bold;
+}
+
+.link-p{
+    font-weight: bold;
+}

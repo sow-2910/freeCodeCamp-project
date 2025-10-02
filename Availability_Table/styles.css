@@ -1,0 +1,96 @@
+:root{
+    --color0: #ffffff;  
+    --color1: #bdfcc9; 
+    --color2: #7cfc00; 
+    --color3: #32cd32; 
+    --color4: #228b22;  
+    --color5: #006400; 
+    --solid-border: 2px solid black;
+    --dashed-border: 0.5px dashed black;
+}
+
+body{
+    background-color: #a9c9a8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+table{
+    border-collapse: collapse;
+    margin: 20px auto;
+    width: 100%;
+    font-size: 18px;
+    text-align: center;
+
+}
+
+.invisible{
+    color: transparent;
+}
+
+.available-0{
+    background-color: var(--color0);
+}
+
+.available-1{
+    background-color: var(--color1);
+}
+
+.available-2{
+    background-color: var(--color2);
+}
+
+.available-3{
+    background-color: var(--color3);
+}
+
+.available-4{
+    background-color: var(--color4);
+}
+
+.available-5{
+    background-color: var(--color5);
+}
+
+.sharp td{
+    border-bottom: var(--solid-border);
+}
+
+.half td{
+    border-bottom: var(--dashed-border);
+}
+
+#legend{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.legend-row{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+#legend span{
+    display: block;
+    margin-bottom: 5px;
+}
+
+
+#legend-gradient{
+    border: 2px solid black;
+    width: 100px;
+    height: 20px;
+    margin: 0 auto;
+    background-image: linear-gradient(to right,var(--color0) 0%, var(--color0) 16.6%,
+    var(--color1) 16.6%, var(--color1) 33.3%,
+    var(--color2) 33.3%, var(--color2) 50%,
+    var(--color3) 50%, var(--color3) 66.6%,
+    var(--color4) 66.6%, var(--color4) 83.3%,
+    var(--color5) 83.3%, var(--color5) 100%);
+}

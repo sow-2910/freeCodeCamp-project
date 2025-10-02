@@ -1,0 +1,49 @@
+h1{
+    text-align: center;
+    color:black;
+    margin-bottom: 50px;
+}
+body{
+    background-color:pink;
+    font-family:'Times New Roman', Times, serif;
+    justify-content: center;
+    padding:50px;
+    display:flex;
+}
+.todo-container{
+    background: white;
+    width:100%;
+    max-width:500px;
+    padding: 25px;
+    border-radius:20px;
+}
+.todo-list{
+    list-style:none;
+    padding-left:0;
+}
+.todo-list > li{
+    background: rgb(0, 102, 128);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding:20px;
+}
+.sub-item{
+    list-style: square;
+    margin:10px auto auto auto;
+}
+.sub-item-link{
+    text-decoration: none;
+}
+.sub-item-link:visited{
+    color:black;
+}
+.sub-item-link:hover{
+    color:green;
+}
+.sub-item-link:focus{
+    color:blue;
+    outline: 2px solid;
+}
+.sub-item-link:active{
+    color:red;
+}

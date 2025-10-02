@@ -1,0 +1,38 @@
+.body{
+    background-color:whitesmoke;
+}
+.blog-post-card{
+    background-color:white;
+    border-radius:10px;
+    width:300px;
+    text-align:center;
+    box-shadow:0 4px 12px grey;
+    margin:100px auto;
+}
+.post-img{
+    width:100%;
+    display:block;
+    border-bottom:5px solid black;
+}
+.post-content{
+    padding:20px;
+}
+.post-title{
+    margin:16px ;
+    color:pink;
+}
+.post-excerpt{
+    margin:16px 0;
+    color:chocolate;
+}
+.read-more{
+    color:whitesmoke;
+    background-color:black;
+    border-radius:5px;
+    margin:20px;
+    padding:10px;
+    display:inline-block;
+}
+.read-more:hover{
+    background-color:grey;
+}

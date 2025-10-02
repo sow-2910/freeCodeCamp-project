@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculus 1 Documentation Page</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <header>Calculus 1 Documentation</header>
+      <a class="nav-link" href="#Limits">Limits</a>
+      <a class="nav-link" href="#Derivatives">Derivatives</a>
+      <a class="nav-link" href="#Applications_of_Derivatives">Applications of Derivatives</a>
+      <a class="nav-link" href="#Integrals">Integrals</a>
+      <a class="nav-link" href="#Application_of_Integrals">Application of Integrals</a>
+    </nav>
+
+    <main id="main-doc">
+      <section class="main-section" id="Limits">
+        <header>Limits</header>
+        <p>
+          The concept of a limit describes the value that a function approaches
+          as the input approaches a certain point
+        </p>
+        <p>Notation: <code>lim_{x→a} f(x) = L</code></p>
+        <p>Limits can be finite or infinite, one-sided or two-sided.</p>
+        <code>// Example: lim_{x→0} (sin x)/x = 1</code>
+        <ul>
+          <li>Left-hand limit</li>
+          <li>Right-hand limit</li>
+          <li>Infinite limit</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Derivatives">
+        <header>Derivatives</header>
+        <p>
+          The derivative represents the rate of change of a function at a given
+          point
+        </p>
+        <p>Definition: <code>f'(x) = lim_{h→0} [f(x+h)-f(x)] / h</code></p>
+        <p>Derivatives can be computed using various rules.</p>
+        <code>// Power Rule: (x^n)' = n*x^(n-1)</code>
+        <ul>
+          <li>Sum Rule</li>
+          <li>Product Rule</li>
+          <li>Chain Rule</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Applications_of_Derivatives">
+        <header>Applications of Derivatives</header>
+        <p>
+          Derivatives are used to find extrema, analyze graph behavior, and
+          solve optimization problems.
+        </p>
+        <p>First derivative test helps determine local maxima and minima.</p>
+        <p>
+          Second derivative test is useful for concavity and inflection points.
+        </p>
+        <code>// Example: maximize profit function P(x)</code>
+        <ul>
+          <li>Finding extrema</li>
+          <li>Curve sketching</li>
+          <li>Optimization</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Integrals">
+        <header>Integrals</header>
+        <p>
+          The integral represents the accumulation of quantities, often
+          interpreted as the area under a curve.
+        </p>
+        <p>Notation: <code>∫ f(x) dx</code></p>
+        <p>
+          Indefinite integrals produce a family of functions, definite integrals
+          produce a number.
+        </p>
+        <code>// Example: ∫ x^2 dx = x^3/3 + C</code>
+        <ul>
+          <li>Indefinite integrals</li>
+          <li>Definite integrals</li>
+          <li>Fundamental Theorem of Calculus</li>
+        </ul>
+      </section>
+
+      <section class="main-section" id="Application_of_Integrals">
+        <header>Application of Integrals</header>
+        <p>
+          Integrals are used to compute areas, volumes, and solve physical
+          problems.
+        </p>
+        <p>They are essential in probability, physics, and engineering.</p>
+        <p>
+          Techniques include substitution, integration by parts, and numerical
+          integration.
+        </p>
+        <code>// Example: volume of revolution using π∫[a,b] (f(x))^2 dx</code>
+        <ul>
+          <li>Area under a curve</li>
+          <li>Volume of solids of revolution</li>
+          <li>Average value of a function</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
